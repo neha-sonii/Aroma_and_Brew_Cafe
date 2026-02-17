@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aroma &amp; Brew Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-cup.png?v=20260217" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-cup.png?v=20260217" />
+  <link rel="shortcut icon" href="/favicon.ico?v=20260217" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
+</head>
+
+<body>
+  <div id="scroll-progress" aria-hidden="true">
+    <div id="scroll-progress-bar"></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <button class="logo-button" type="button" data-scroll="#home" aria-label="Go to top">
+        <img
+          src="./assets/Aroma-brew cafe 2.png?v=4"
+          alt=""
+          class="logo-image logo-image-hero"
+          width="715"
+          height="402"
+        />
+        <img
+          src="./assets/aroma-brew-logo.png?v=4"
+          alt=""
+          class="logo-image logo-image-scrolled"
+          width="715"
+          height="402"
+        />
+      </button>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <button type="button" class="nav-link" data-scroll="#home">Home</button>
+        <button type="button" class="nav-link" data-scroll="#menu">Menu</button>
+        <button type="button" class="nav-link" data-scroll="#about">About</button>
+        <button type="button" class="nav-link" data-scroll="#location">Location</button>
+        <button type="button" class="nav-link" data-scroll="#contact">Contact</button>
+      </nav>
+
+      <button type="button" class="btn btn-primary desktop-visit" data-scroll="#location">Visit Cafe</button>
+
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false"
+        aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu" aria-label="Mobile">
+      <button type="button" class="mobile-link" data-scroll="#home">Home</button>
+      <button type="button" class="mobile-link" data-scroll="#menu">Menu</button>
+      <button type="button" class="mobile-link" data-scroll="#about">About</button>
+      <button type="button" class="mobile-link" data-scroll="#location">Location</button>
+      <button type="button" class="mobile-link" data-scroll="#contact">Contact</button>
+      <button type="button" class="btn btn-primary mobile-visit" data-scroll="#location">Visit Cafe</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <img id="hero-bg-image"
+          src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjBzaG9wfGVufDB8fHx8MTc2OTI1MTY4OXww&ixlib=rb-4.1.0&q=85"
+          alt="Coffee shop interior" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div id="hero-beans" class="hero-beans" aria-hidden="true"></div>
+
+      <div class="container hero-content reveal">
+        <h1>Wake Up to Perfection</h1>
+        <p>Handcrafted coffee made with passion, served with love</p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary btn-large" data-scroll="#menu">View Menu</button>
+          <button type="button" class="btn btn-outline btn-large" data-scroll="#location">Visit Us</button>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <button type="button" data-scroll="#featured" aria-label="Scroll to featured">v</button>
+      </div>
+
+      <div class="steam-wrapper" aria-hidden="true">
+        <div class="steam-container">
+          <div class="steam steam-1"></div>
+          <div class="steam steam-2"></div>
+          <div class="steam steam-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section section-cream">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Our Signature Brews</h2>
+          <div class="title-line"></div>
+        </div>
+        <div id="featured-grid" class="featured-grid">
+          <article class="card">
+            <div class="card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1583165278997-0250ea5d72e2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwzfHxlc3ByZXNzb3xlbnwwfHx8fDE3NjkyNTE3MDd8MA&ixlib=rb-4.1.0&q=85"
+                alt="Classic Espresso" />
+            </div>
+            <div class="card-body">
+              <h3>Classic Espresso</h3>
+              <p>Rich, bold, and perfectly extracted from our house blend beans</p>
+              <div class="card-meta">
+                <span class="card-price">$3.50</span>
+                <span class="card-note">Served In-Cafe</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1529892485617-25f63cd7b1e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxsYXR0ZSUyMGFydHxlbnwwfHx8fDE3NjkyNTE3MDF8MA&ixlib=rb-4.1.0&q=85"
+                alt="Signature Latte" />
+            </div>
+            <div class="card-body">
+              <h3>Signature Latte</h3>
+              <p>Silky smooth espresso with perfectly steamed milk and artful foam</p>
+              <div class="card-meta">
+                <span class="card-price">$4.75</span>
+                <span class="card-note">Served In-Cafe</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1497636577773-f1231844b336?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxsYXR0ZSUyMGFydHxlbnwwfHx8fDE3NjkyNTE3MDF8MA&ixlib=rb-4.1.0&q=85"
+                alt="Caramel Macchiato" />
+            </div>
+            <div class="card-body">
+              <h3>Caramel Macchiato</h3>
+              <p>Sweet caramel meets velvety espresso in this indulgent favorite</p>
+              <div class="card-meta">
+                <span class="card-price">$5.25</span>
+                <span class="card-note">Served In-Cafe</span>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1596952954288-16862d37405b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHw0fHxlc3ByZXNzb3xlbnwwfHx8fDE3NjkyNTE3MDd8MA&ixlib=rb-4.1.0&q=85"
+                alt="Cold Brew" />
+            </div>
+            <div class="card-body">
+              <h3>Cold Brew</h3>
+              <p>Slow-steeped for 24 hours for a smooth, refreshing finish</p>
+              <div class="card-meta">
+                <span class="card-price">$4.50</span>
+                <span class="card-note">Served In-Cafe</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-charcoal">
+      <div class="container about-grid">
+        <div class="about-photo reveal reveal-left">
+          <img
+            src="https://images.unsplash.com/photo-1507915135761-41a0a222c709?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwyfHxiYXJpc3RhfGVufDB8fHx8MTc2OTI1MTcxOXww&ixlib=rb-4.1.0&q=85"
+            alt="Barista preparing coffee" />
+          <div class="photo-accent photo-accent-one"></div>
+          <div class="photo-accent photo-accent-two"></div>
+        </div>
+        <div class="about-copy reveal reveal-right">
+          <h2>Our Story</h2>
+          <div class="title-line"></div>
+          <div id="about-paragraphs">
+            <p>
+              At Aroma &amp; Brew Cafe, we believe that every cup of coffee tells a story. Founded in 2015, our
+              journey began with a simple passion: to craft the perfect cup of coffee that brings people together.
+            </p>
+            <p>
+              We source our beans directly from sustainable farms across the globe, roasting them in small batches
+              to ensure optimal freshness and flavor.
+            </p>
+            <p>
+              More than just a coffee shop, we have created a community space where friends meet, ideas are born,
+              and moments are savored.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div>
+              <strong>10+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div class="divider"></div>
+            <div>
+              <strong>50K+</strong>
+              <span>Happy Customers</span>
+            </div>
+            <div class="divider"></div>
+            <div>
+              <strong>25+</strong>
+              <span>Coffee Varieties</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section section-cream">
+      <div class="container menu-wrap">
+        <div class="section-title reveal">
+          <h2>Our Menu</h2>
+          <div class="title-line"></div>
+        </div>
+        <div id="menu-tabs" class="menu-tabs">
+          <button type="button" class="menu-tab active" data-category="coffee">coffee</button>
+          <button type="button" class="menu-tab" data-category="pastries">pastries</button>
+          <button type="button" class="menu-tab" data-category="specials">specials</button>
+        </div>
+        <div class="menu-panel">
+          <div id="menu-items">
+            <div class="menu-item visible">
+              <div>
+                <h4>Espresso</h4>
+                <p>Pure, intense coffee essence</p>
+              </div>
+              <span class="menu-price">$3.50</span>
+            </div>
+            <div class="menu-item visible">
+              <div>
+                <h4>Americano</h4>
+                <p>Espresso with hot water</p>
+              </div>
+              <span class="menu-price">$3.75</span>
+            </div>
+            <div class="menu-item visible">
+              <div>
+                <h4>Cappuccino</h4>
+                <p>Equal parts espresso, steamed milk, foam</p>
+              </div>
+              <span class="menu-price">$4.50</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="section section-cream">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Find Us</h2>
+          <div class="title-line"></div>
+        </div>
+        <div class="location-grid">
+          <div class="map-wrap reveal reveal-left">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.7152203627996!2d-118.4003563!3d34.0736204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc04d6d147ab%3A0xd6c7c379fd081ed1!2sBeverly%20Hills%2C%20CA%2090210!5e0!3m2!1sen!2sus!4v1635959481123!5m2!1sen!2sus"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Aroma and Brew location map"></iframe>
+          </div>
+          <div class="location-card reveal reveal-right">
+            <div class="info-item">
+              <div class="icon-box">ADR</div>
+              <div>
+                <h3>Address</h3>
+                <p id="location-address">123 Coffee Lane, Brewville, CA 90210</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon-box">HRS</div>
+              <div>
+                <h3>Opening Hours</h3>
+                <div id="location-hours" class="hours-list">
+                  <div class="hours-row"><span>Monday - Friday</span><strong>6:00 AM - 8:00 PM</strong></div>
+                  <div class="hours-row"><span>Saturday</span><strong>7:00 AM - 9:00 PM</strong></div>
+                  <div class="hours-row"><span>Sunday</span><strong>8:00 AM - 6:00 PM</strong></div>
+                </div>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon-box">TEL</div>
+              <div>
+                <h3>Phone</h3>
+                <a id="location-phone" href="tel:(555) 123-BREW">(555) 123-BREW</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon-box">MAIL</div>
+              <div>
+                <h3>Email</h3>
+                <a id="location-email" href="mailto:hello@aromaandbrew.com">hello@aromaandbrew.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section section-charcoal">
+      <div class="container">
+        <div class="section-title section-title-light reveal">
+          <h2>Gallery</h2>
+          <div class="title-line"></div>
+        </div>
+        <div id="gallery-grid" class="gallery-grid">
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1529892485617-25f63cd7b1e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxsYXR0ZSUyMGFydHxlbnwwfHx8fDE3NjkyNTE3MDF8MA&ixlib=rb-4.1.0&q=85"
+              alt="Latte Art" />
+            <figcaption>Latte Art</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1623334044303-241021148842?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwxfHxwYXN0cmllc3xlbnwwfHx8fDE3NjkyNDM2NzF8MA&ixlib=rb-4.1.0&q=85"
+              alt="Fresh Pastries" />
+            <figcaption>Fresh Pastries</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1511081692775-05d0f180a065?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBzaG9wfGVufDB8fHx8MTc2OTI1MTY4OXww&ixlib=rb-4.1.0&q=85"
+              alt="Cafe Interior" />
+            <figcaption>Cafe Interior</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1532713107108-dfb5d8d2fc42?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxiYXJpc3RhfGVufDB8fHx8MTc2OTI1MTcxOXww&ixlib=rb-4.1.0&q=85"
+              alt="Barista at Work" />
+            <figcaption>Barista at Work</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section section-cream testimonials">
+      <div class="quote-bg quote-bg-left">"</div>
+      <div class="quote-bg quote-bg-right">"</div>
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>What Our Customers Say</h2>
+          <div class="title-line"></div>
+        </div>
+          <div class="testimonial-shell reveal">
+            <button type="button" class="slide-arrow left" id="testimonial-prev"
+              aria-label="Previous testimonial">&lt;</button>
+            <button type="button" class="slide-arrow right" id="testimonial-next"
+              aria-label="Next testimonial">&gt;</button>
+            <div class="testimonial-quote">"</div>
+            <div class="testimonial-viewport">
+              <div id="testimonial-track" class="testimonial-track">
+                <article class="testimonial-slide">
+                  <div class="testimonial-top">
+                    <div class="testimonial-avatar">SM</div>
+                    <div class="testimonial-meta">
+                      <h3 class="testimonial-author">Sarah M.</h3>
+                      <p>Cafe Guest</p>
+                    </div>
+                  </div>
+                  <p class="testimonial-text">
+                    "The best latte I have ever had! The atmosphere is cozy and the staff makes you feel like family."
+                  </p>
+                  <div class="testimonial-stars">
+                    <span class="star">&#9733;</span><span class="star">&#9733;</span><span class="star">&#9733;</span><span
+                      class="star">&#9733;</span><span class="star">&#9733;</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        <div id="testimonial-dots" class="testimonial-dots"><button type="button" class="dot active"></button></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-saddle">
+      <div class="pattern-overlay" aria-hidden="true"></div>
+      <div class="container contact-wrap reveal">
+        <h2>Stay Caffeinated</h2>
+        <p>Get our latest brews and offers delivered straight to your inbox</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input id="newsletter-email" type="email" name="email" placeholder="Enter your email" required
+            autocomplete="email" />
+          <button id="newsletter-button" type="submit" class="btn btn-primary btn-newsletter">
+            <span id="newsletter-button-label">Subscribe</span>
+          </button>
+        </form>
+        <small>No spam, unsubscribe anytime. We respect your privacy.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+            <img src="./assets/Aroma-brew cafe 2.png?v=4" alt="Aroma and Brew Cafe logo" class="footer-logo" width="715"
+              height="402" />
+          <p>Crafting perfect moments, one cup at a time. Visit us for an unforgettable coffee experience.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-scroll="#home">Home</button></li>
+            <li><button type="button" data-scroll="#menu">Menu</button></li>
+            <li><button type="button" data-scroll="#about">About</button></li>
+            <li><button type="button" data-scroll="#location">Location</button></li>
+            <li><button type="button" data-scroll="#contact">Contact</button></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact Us</h3>
+          <ul class="footer-contact">
+            <li><span class="footer-label">Address</span><span id="footer-address">123 Coffee Lane, Brewville, CA
+                90210</span></li>
+            <li><span class="footer-label">Phone</span><a id="footer-phone" href="tel:(555) 123-BREW">(555) 123-BREW</a>
+            </li>
+            <li>
+              <span class="footer-label">Email</span><a id="footer-email"
+                href="mailto:hello@aromaandbrew.com">hello@aromaandbrew.com</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Opening Hours</h3>
+          <ul id="footer-hours" class="footer-hours">
+            <li><span>Monday - Friday</span><span>6:00 AM - 8:00 PM</span></li>
+            <li><span>Saturday</span><span>7:00 AM - 9:00 PM</span></li>
+            <li><span>Sunday</span><span>8:00 AM - 6:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p id="copyright-text">(c) 2026 Aroma &amp; Brew Cafe. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Twitter">X</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">^</button>
+
+  <div id="gallery-modal" class="gallery-modal" aria-hidden="true">
+    <button type="button" id="gallery-close" class="gallery-close" aria-label="Close image">x</button>
+    <img id="gallery-modal-image" src="" alt="" />
+    <p id="gallery-modal-caption"></p>
+  </div>
+
+  <script src="./script.js?v=5"></script>
+</body>
+
+</html>
